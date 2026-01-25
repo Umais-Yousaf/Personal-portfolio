@@ -4,7 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
-export default function Navbar(): JSX.Element {
+export default function Navbar(){
   const [open, setOpen] = useState(false);
 
   const navItems = [
